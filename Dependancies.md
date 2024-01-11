@@ -3,7 +3,7 @@ Mango Revival **requires** some plugins to run, these are dependancies. Some plu
 
 # Dependancies
 - [Vault](https://www.spigotmc.org/resources/vault.34315/)
-- Any economy plugin, for example, essentials
+- Any economy plugin, for example, [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)
 
 # Soft dependancies
 - None
